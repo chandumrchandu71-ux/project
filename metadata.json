@@ -1,0 +1,6 @@
+{
+  "name": "StudyDesk - Student Task Manager",
+  "description": "A clean, responsive student task and assignment manager built with HTML5, CSS3, Vanilla JavaScript, and browser localStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
